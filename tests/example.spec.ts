@@ -14,3 +14,11 @@ test('click get started link', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Installation' })).toBeVisible();
 
 });
+test('fill input fields', async ({ page }) => {
+
+  await page.goto('https://www.w3schools.com/html/html_forms.asp');
+
+await page.getByLabel('First name:').fill('Nusrat');
+await page.getByLabel('Last name:').fill('Jahan');
+
+});
